@@ -166,3 +166,7 @@ cython_debug/
 *:Zone.Identifier
 frontend/
 Я
+
+# Test databases
+test_users.db
+*.db-journal
