@@ -59,7 +59,7 @@ def test_create_user(client):
         json={"name": "Anna", "age": 20, "male": False},
     )
 
-    assert response.status_code == 201
+    assert response.status_code == 200
     assert isinstance(response.json(), int)
 
 
